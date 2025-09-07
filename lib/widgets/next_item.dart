@@ -14,7 +14,7 @@ class NextItem extends StatelessWidget {
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(16),
           ),
-          backgroundColor: Colors.black,
+          backgroundColor: Colors.black12,
           foregroundColor: Colors.white,
         ),
         onPressed: onPressed,
@@ -22,7 +22,9 @@ class NextItem extends StatelessWidget {
           "Next",
           style: Theme.of(
             context,
-          ).textTheme.bodyLarge!.copyWith(color: Colors.white),
+          ).textTheme.bodyLarge!.copyWith(
+            color: Colors.white,
+            ),
         ),
       ),
     );
